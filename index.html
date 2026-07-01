@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>앵무새 크기 도감 · 실제 크기를 체감해 보세요</title>
+  <meta name="description" content="다양한 종의 앵무새 크기를 실제 크기로 체감해 보는 웹 도감" />
+  <!-- ChosunGu(조선굴림체) 무료 웹폰트는 styles.css의 @font-face(jsDelivr)로 불러옵니다 -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 숲 배경 -->
+  <div class="forest" aria-hidden="true">
+    <svg viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice">
+      <rect width="1440" height="420" fill="#eef6ec"/>
+      <!-- 먼 숲 -->
+      <g fill="#cfe6c8">
+        <path d="M0 320 L70 200 L140 320 Z"/><path d="M120 330 L210 170 L300 330 Z"/>
+        <path d="M280 320 L360 210 L440 320 Z"/><path d="M430 330 L520 180 L610 330 Z"/>
+        <path d="M600 320 L680 200 L760 320 Z"/><path d="M750 330 L840 175 L930 330 Z"/>
+        <path d="M920 320 L1000 205 L1080 320 Z"/><path d="M1070 330 L1160 180 L1250 330 Z"/>
+        <path d="M1240 320 L1320 200 L1400 320 Z"/>
+      </g>
+      <!-- 가까운 숲 -->
+      <g fill="#a9d49b">
+        <path d="M-20 420 L80 230 L180 420 Z"/><path d="M150 420 L270 200 L390 420 Z"/>
+        <path d="M360 420 L470 240 L580 420 Z"/><path d="M560 420 L690 195 L820 420 Z"/>
+        <path d="M790 420 L900 240 L1010 420 Z"/><path d="M990 420 L1120 200 L1250 420 Z"/>
+        <path d="M1220 420 L1330 235 L1460 420 Z"/>
+      </g>
+      <rect y="380" width="1440" height="40" fill="#8cc47c"/>
+    </svg>
+  </div>
+
+  <header class="hero">
+    <h1 class="hero__title">앵무새 크기 도감</h1>
+    <p class="hero__sub">보고싶은 앵무새를 눌러보세요. <b>실제 크기</b>를 알아볼 수 있어요.</p>
+  </header>
+
+  <main>
+    <section id="gallery" class="gallery" aria-label="앵무새 목록"></section>
+    <div class="go-compare">
+      <p id="select-hint" class="select-hint">비교할 앵무새를 최대 3개까지 선택하세요</p>
+      <button id="go-compare-btn" class="go-btn" disabled>앵무새 보러가기 →</button>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <span>크기는 종별 평균 몸길이(부리~꼬리) 기준의 근사값이에요.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

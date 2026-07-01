@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>앵무새 크기 비교 · 앵무새 크기 도감</title>
+  <meta name="description" content="선택한 앵무새를 횃대 위에 올려 사람과 크기를 비교해 보는 페이지" />
+  <!-- ChosunGu(조선굴림체) 무료 웹폰트는 styles.css의 @font-face(jsDelivr)로 불러옵니다 -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-compare">
+  <header class="hero">
+    <h1 class="hero__title">앵무새 크기 비교</h1>
+    <p class="hero__sub">앵무새를 클릭해보세요. <b>자세한 정보</b>를 알아볼 수 있어요.</p>
+  </header>
+
+  <main class="compare-main">
+    <div class="perch-stage">
+      <div id="scene" class="scene"></div>
+    </div>
+
+    <div id="bird-info" class="bird-info">
+      <p class="info-empty">횃대 위 앵무새를 클릭하면 자세한 정보가 여기에 나와요.</p>
+    </div>
+
+    <div class="reselect">
+      <a class="go-btn" href="index.html">← 앵무새 다시 선택하러 가기</a>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
